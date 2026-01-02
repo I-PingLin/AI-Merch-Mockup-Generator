@@ -1,0 +1,13 @@
+<div class="w-full max-w-lg mx-auto bg-gray-800/50 rounded-xl border border-gray-700 shadow-lg p-8 text-center">
+  <h2 class="text-2xl font-bold mb-4 text-gray-200">Step 1: Upload Your Logo</h2>
+  <div class="relative border-2 border-dashed border-gray-600 rounded-lg p-8 hover:border-purple-500 transition-colors duration-300">
+    <input type="file" (change)="onFileSelected($event)" accept="image/png, image/jpeg, image/webp" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" id="logo-upload">
+    <label for="logo-upload" class="flex flex-col items-center justify-center space-y-4 cursor-pointer">
+      <svg class="w-16 h-16 text-gray-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 16.5V9.75m0 0l-3.75 3.75M12 9.75l3.75 3.75M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM21 6.75l-3.75-3.75L15.47 4.78 19.22 8.53 21 6.75z" />
+      </svg>
+      <span class="font-semibold text-gray-300">Click to upload or drag and drop</span>
+      <span class="text-sm text-gray-500">PNG, JPG, WEBP (transparent background recommended)</span>
+    </label>
+  </div>
+</div>
